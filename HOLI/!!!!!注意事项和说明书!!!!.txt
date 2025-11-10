@@ -1,0 +1,15 @@
+程序和操作组的对应如下：
+1：长期整合
+2：长期分析
+3：短期整合
+4：短期分析
+注意：在开始实验前请将输入法调整成英文，否则容易露陷。实验请创建一个快捷方式并且运行.ebs3文件而不是.es3。
+
+The corresponding programs of groups:
+1: Long-term and Holistic thinking
+2: Long-term and Analytic thinking
+3: Short-term and Holistic thinking
+4: Short-term and Analytic thinking
+Notice: Please check your input method and make sure it's English before the experiment, or it might be revealed. Please create a shortcut of the Number.ebs3 file and run it for the experiment instead of .es3 files. 
+
+Written by CherryScallion at 26/04/2025 10:57
